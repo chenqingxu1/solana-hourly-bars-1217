@@ -32,3 +32,8 @@ submission; the dev number is a sanity check, not a promise.
 
 `vendor/makefun_bars.py` is the kit's Python shim, vendored as its
 header instructs. License: MIT, see `LICENSE`.
+
+![rank](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/chenqingxu1/solana-hourly-bars-1217/rank.svg)
+![reward](https://make.fun/badge/u-tidy-panda-57-1115-free-solana-e325f39e/chenqingxu1/solana-hourly-bars-1217/reward.svg)
+
+
